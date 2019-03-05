@@ -6,7 +6,7 @@ Features:
  - Choose how many cards that you have in your hand.
  - Choose how many cards that the dealer has in their hand.
  - Draw any number of cards at any point.
- - One centralized variable (draw)
+ - One centralized variable ([draw](https://github.com/Reapersitioning/Card-Game-Base/wiki/Important-Variables))
 
 
 To be added: 
